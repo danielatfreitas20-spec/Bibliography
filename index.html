@@ -1,11 +1,316 @@
-1.	Ferri-Borgogno S, Zhu Y, Sheng J, Burks JK, Gomez JA, Wong KK, et al. Spatial transcriptomics depict ligand-receptor crosstalk heterogeneity at the tumor-stroma interface in long-term ovarian cancer survivors. Cancer Res. 2023 May 2;83(9):1503–16. doi:10.1158/0008-5472.CAN-22-1821 PubMed PMID: 36787106; PubMed Central PMCID: PMC10159916.
-2.	Milanesio MC, Giordano S, Valabrega G. Clinical Implications of DNA Repair Defects in High-Grade Serous Ovarian Carcinomas. Cancers (Basel). 2020 May 21;12(5):1315. doi:10.3390/cancers12051315 PubMed PMID: 32455819; PubMed Central PMCID: PMC7281678
-3.	Corvigno S, Burks JK, Hu W, Zhong Y, Jennings NB, Fleming ND, et al. Immune microenvironment composition in high-grade serous ovarian cancers based on BRCA mutational status. J Cancer Res Clin Oncol. 2021 Dec 1;147(12):3545–55. doi:10.1007/s00432-021-03778-1
-4.	Huang S, Ouyang L, Tang J, Qian K, Chen X, Xu Z, et al. Spatial transcriptomics: a new frontier in cancer research. CCB. 2024 Jun 4;3(1):13. doi:10.1007/s44272-024-00018-8
-5.	Cho KS, Liu Y, Pei G, Chen J, Dai Y, Liu Y, et al. Pan-cancer spatial atlas of tertiary lymphoid structures. Science. 2026 May 28;392(6801):eadz2742. doi:10.1126/science.adz2742
-6.	Qian J, Bassiouni R, Jin Y, Rajpara S, Neuman M, Khetan VU, et al. Multi-omics analysis of high-grade serous ovarian cancers reveals heterogeneity and distinct immunological patterns based upon clinico-genomic status. PLOS Genetics. 2026 Oct 22;22(10):e1012355. doi:10.1371/journal.pgen.1012355
-7.	10x Genomics [Internet]. [cited 2026 Dec 1]. Single-Library FFPE Analysis with spaceranger count | Official 10x Genomics Support. Available from: https://www.10xgenomics.com/support/software/space-ranger/latest/analysis/running-pipelines/probe-based-assay-count-spatial-gex
-8.	Cell2location
-9.	Li X, Chu X, Xu W, Yang Y, Wei T, Bo Y, et al. Integrated spatial transcriptomic profiling to dissect the cellular characteristics of tumor-associated tertiary lymphoid structures. Cell Reports. 2025 Sep 23;44(9). doi:10.1016/j.celrep.2025.116250 PubMed PMID: 40934085.
-10.	.
-11.	.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bibliography | Spatial Transcriptomics</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f6f8;
+      color: #243746;
+      line-height: 1.65;
+    }
+
+    header {
+      background: #18324b;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #dce8ef;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+
+    .intro {
+      background: white;
+      padding: 18px;
+      border-left: 5px solid #2f6685;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .references {
+      list-style: none;
+      padding: 0;
+      counter-reset: reference;
+    }
+
+    .references li {
+      counter-increment: reference;
+      background: white;
+      border: 1px solid #dce6eb;
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 14px;
+      display: grid;
+      grid-template-columns: 35px 1fr;
+      gap: 10px;
+      overflow-wrap: anywhere;
+    }
+
+    .references li::before {
+      content: counter(reference) ".";
+      font-weight: bold;
+      color: #2f6685;
+      font-size: 1.1rem;
+    }
+
+    .references p {
+      margin: 0;
+    }
+
+    .links {
+      margin-top: 10px !important;
+      font-size: 0.9rem;
+    }
+
+    a {
+      color: #21648a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #18324b;
+    }
+
+    .incomplete {
+      background: #fffaf0 !important;
+      border-color: #eadfc8 !important;
+    }
+
+    .note {
+      color: #796543;
+      font-size: 0.9rem;
+      margin-top: 6px !important;
+    }
+
+    footer {
+      text-align: center;
+      color: #647684;
+      padding: 20px;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      .references li {
+        grid-template-columns: 25px 1fr;
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Spatial Transcriptomics &amp; Ovarian Cancer</h1>
+    <p>
+      Bibliography on the tumour microenvironment,
+      BRCA status and tertiary lymphoid structures (TLS)
+    </p>
+  </header>
+
+  <main>
+
+    <div class="intro">
+      This page contains the references used in the
+      scientific project. Click on the DOI or PubMed
+      links to access the original publications.
+    </div>
+
+    <ol class="references">
+
+      <li>
+        <div>
+          <p>
+            Ferri-Borgogno S, Zhu Y, Sheng J, Burks JK,
+            Gomez JA, Wong KK, et al. Spatial transcriptomics
+            depict ligand-receptor crosstalk heterogeneity
+            at the tumor-stroma interface in long-term
+            ovarian cancer survivors.
+            <em>Cancer Res.</em> 2023;83(9):1503–16.
+          </p>
+          <p class="links">
+            <a href="https://doi.org/10.1158/0008-5472.CAN-22-1821"
+               target="_blank" rel="noopener">DOI</a> |
+            <a href="https://pubmed.ncbi.nlm.nih.gov/36787106/"
+               target="_blank" rel="noopener">PubMed</a> |
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10159916/"
+               target="_blank" rel="noopener">Full text</a>
+          </p>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <p>
+            Milanesio MC, Giordano S, Valabrega G.
+            Clinical Implications of DNA Repair Defects
+            in High-Grade Serous Ovarian Carcinomas.
+            <em>Cancers (Basel).</em> 2020;12(5):1315.
+          </p>
+          <p class="links">
+            <a href="https://doi.org/10.3390/cancers12051315"
+               target="_blank" rel="noopener">DOI</a> |
+            <a href="https://pubmed.ncbi.nlm.nih.gov/32455819/"
+               target="_blank" rel="noopener">PubMed</a> |
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7281678/"
+               target="_blank" rel="noopener">Full text</a>
+          </p>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <p>
+            Corvigno S, Burks JK, Hu W, Zhong Y,
+            Jennings NB, Fleming ND, et al.
+            Immune microenvironment composition in
+            high-grade serous ovarian cancers based
+            on BRCA mutational status.
+            <em>J Cancer Res Clin Oncol.</em>
+            2021;147(12):3545–55.
+          </p>
+          <p class="links">
+            <a href="https://doi.org/10.1007/s00432-021-03778-1"
+               target="_blank" rel="noopener">DOI</a>
+          </p>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <p>
+            Huang S, Ouyang L, Tang J, Qian K,
+            Chen X, Xu Z, et al. Spatial transcriptomics:
+            a new frontier in cancer research.
+            <em>CCB.</em> 2024;3(1):13.
+          </p>
+          <p class="links">
+            <a href="https://doi.org/10.1007/s44272-024-00018-8"
+               target="_blank" rel="noopener">DOI</a>
+          </p>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <p>
+            Cho KS, Liu Y, Pei G, Chen J, Dai Y, Liu Y,
+            et al. Pan-cancer spatial atlas of tertiary
+            lymphoid structures.
+            <em>Science.</em> 2026;392(6801):eadz2742.
+          </p>
+          <p class="links">
+            <a href="https://doi.org/10.1126/science.adz2742"
+               target="_blank" rel="noopener">DOI</a>
+          </p>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <p>
+            Qian J, Bassiouni R, Jin Y, Rajpara S,
+            Neuman M, Khetan VU, et al. Multi-omics
+            analysis of high-grade serous ovarian cancers
+            reveals heterogeneity and distinct
+            immunological patterns based upon
+            clinico-genomic status.
+            <em>PLOS Genetics.</em>
+            2026;22(10):e1012355.
+          </p>
+          <p class="links">
+            <a href="https://doi.org/10.1371/journal.pgen.1012355"
+               target="_blank" rel="noopener">DOI</a>
+          </p>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <p>
+            10x Genomics [Internet]. Single-Library FFPE
+            Analysis with spaceranger count. Official
+            10x Genomics Support.
+          </p>
+          <p class="links">
+            <a href="https://www.10xgenomics.com/support/software/space-ranger/latest/analysis/running-pipelines/probe-based-assay-count-spatial-gex"
+               target="_blank" rel="noopener">
+              10x Genomics Support
+            </a>
+          </p>
+        </div>
+      </li>
+
+      <li class="incomplete">
+        <div>
+          <p>Cell2location.</p>
+          <p class="note">
+            Please add the complete reference and source link.
+          </p>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <p>
+            Li X, Chu X, Xu W, Yang Y, Wei T, Bo Y, et al.
+            Integrated spatial transcriptomic profiling
+            to dissect the cellular characteristics of
+            tumor-associated tertiary lymphoid structures.
+            <em>Cell Rep.</em> 2025;44(9):116250.
+          </p>
+          <p class="links">
+            <a href="https://doi.org/10.1016/j.celrep.2025.116250"
+               target="_blank" rel="noopener">DOI</a> |
+            <a href="https://pubmed.ncbi.nlm.nih.gov/40934085/"
+               target="_blank" rel="noopener">PubMed</a>
+          </p>
+        </div>
+      </li>
+
+    </ol>
+
+    <div class="intro">
+      <strong>References to complete:</strong>
+      Cell2location, reference 10 and reference 11.
+    </div>
+
+  </main>
+
+  <footer>
+    Scientific project bibliography
+  </footer>
+
+</body>
+</html>
+
